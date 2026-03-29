@@ -1,0 +1,38 @@
+.cart-page {
+    width: 800px;
+    margin: 0 auto;
+}
+
+.cart-item {
+    display: flex;
+    border: 1px solid #ccc;
+    margin: 15px 0;
+    padding: 15px;
+    background: white;
+}
+
+.cart-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.cart-controls {
+    margin: 10px 0;
+}
+
+.cart-controls button {
+    width: 30px;
+    height: 30px;
+}
+
+.order-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
